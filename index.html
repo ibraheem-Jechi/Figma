@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- head -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/lottie-web@5.7.13/build/player/lottie.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    
+
+</head>
+<!-- body -->
+<body>
+    <div class="allofall">
+        <!-- section 1 nav -->
+        <section>
+            <div class="nav" data-aos="fade-down">
+                <div class="logo">
+                    <img src="Ellipse 1.png" alt="Logo" width="26px" height="26px">Logo
+                </div>
+                <ul class="header_nav">
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Team</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="animated-background">
+    <img src="" class="person person1" alt="">
+    <img src=""class="person person2" alt="">
+</div>
+
+            <!-- Title -->
+            <div class="container">
+                <div class="Title" data-aos="fade-up">
+                    <h1>The dawn of a new era in health is here</h1>
+                </div>
+                <div class="par1" data-aos="fade-up" data-aos-delay="200">
+                    <p>Lorem ipsum dolor sit amet consectetur. Quam ut consequat at a. Diam lacus platea orci vel elit
+                        blandit facilisis</p>
+                </div>
+            </div>
+
+            <div class="buttonContainer" data-aos="zoom-in" data-aos-delay="400">
+                <button class="button1" id="joinButton">Join now</button>
+            </div>
+
+            <!-- Images -->
+            <div class="Images">
+                <img src="jared-rice-xce530fBHrk-unsplash 1(1).png" alt="Picture 1" class="image1" data-aos="fade-right">
+                <img src="katherine-hanlon-mod2s3-qFOc-unsplash 1.png" alt="Picture 2" class="image2" data-aos="fade-left">
+            </div>
+
+
+        
+
+
+        <!-- section2  -->
+        <section class="abouts">
+            <div class="sec2">
+                <div name="About">
+                    <div name="About_title" data-aos="fade-up">
+                        <h2 class="ac">Wellbeing is welldoing</h2>
+                    </div>
+                    <div class="info12">
+                        <div class="info1" data-aos="fade-right">
+                            <img src="Vector.png" alt="vector icon" class="vec1" id="vec1">
+                            <p id="message">Lorem ipsum dolor sit <br>amet consectetur. <br>Quam ut consequat <br>at a. Diam lacus platea
+                                <br>orci vel elit.</p>
+                        </div>
+                        <div class="info2" data-aos="fade-left">
+                            <img src="Vector.png" alt="vector icon 2" class="vec2" id="vec2">
+                            <p>Lorem ipsum dolor sit <br>amet consectetur.<br> Quam ut consequat <br>at a. Diam lacus platea
+                                <br>orci vel elit.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="Yoga" data-aos="zoom-in">
+                    <img src="Illustration.png" alt="Yoga Picture" class="yoga-pic">
+                </div>
+            </div>
+        </section>
+
+
+
+
+        <!-- section3 -->
+        <section class="product">
+            <div class="About-product">
+                <div class="product_pic" data-aos="fade-right">
+                    <img src="Group 15.png" alt="product Picture" class="product-pics">
+                </div>
+                <div class="efg">
+                    <div class="product_info" data-aos="fade-up">
+                        <h2 class="fresh-org">Fresh organic produce</h2>
+                    </div>
+                    <div class="more_info">
+                        <div class="abc1" data-aos="fade-up" data-aos-delay="100">
+                            <img src="Icon.png" alt="icon1" class="leaves">
+                            <p>Lorem ipsum dolor sit amet consectetur. Quam ut <br>consequat at a. Diam lacus platea</p>
+                        </div>
+                        <div class="abc2" data-aos="fade-up" data-aos-delay="200">
+                            <img src="Icon.png" alt="icon2" class="leaves">
+                            <p>Lorem ipsum dolor sit amet consectetur. Quam ut <br>consequat at a. Diam lacus platea</p>
+                        </div>
+                        <div class="abc3" data-aos="fade-up" data-aos-delay="300">
+                            <img src="Icon.png" alt="icon2" class="leaves">
+                            <p>Lorem ipsum dolor sit amet consectetur. Quam ut <br>consequat at a. Diam lacus platea</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="chatbot-container">
+  <div class="chatbot-header">Chat with us</div>
+  <div class="chatbot-body" id="chat-body">
+    <div class="chat-message bot">Hi there! How can I help you today?</div>
+  </div>
+  <div class="chatbot-input">
+    <input type="text" id="user-input" placeholder="Type your message...">
+    <button onclick="sendMessage()">Send</button>
+  </div>
+</div>
+<button class="chatbot-toggle" onclick="toggleChat()">💬</button>
+
+
+        </section>
+        <section class="tog-sec">
+            <button class="tog" onclick="display()">Toggle Section</button>
+        </section>
+
+
+        <!-- section4 -->
+        <section class="juic" id="sec1">
+            <div class="sec1" >
+                <div class="Advice">
+                    <div class="juices" data-aos="zoom-in">
+                        <img src="Illustration 2.png" alt="juices Picture" class="img-jui" id="img-jui">
+                    </div>
+                </div>
+                <div class="all-advice">
+                    <div class="about advice" data-aos="fade-up">
+                        <h2 class="title-advice">You are what you eat</h2>
+                    </div>
+                    <div class="icons_infos">
+                        <div class="inf" data-aos="fade-right">
+                            <img src="Vector.png" alt="vector icon3" class="pho">
+                            <p>Lorem ipsum dolor sit amet <br>consectetur. Quam ut consequat<br> at a. Diam lacus plateab orci
+                                <br>vel elit.</p>
+                        </div>
+                        <div class="icons and infos2" data-aos="fade-left">
+                            <img src="Vector.png" alt="vector icon4" class="pho">
+                            <p>Lorem ipsum dolor sit amet<br> consectetur. Quam ut consequat<br> at a. Diam lacus platea orci
+                                <br>vel elit.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class = "show-more">
+           <h2>Item List</h2>
+        <ul class="itemList" id="itemList"></ul>
+
+        <button class="showMoreBtn" id="showMoreBtn">Show more</button>
+        <p id="noMoreMsg" style="display:none; color: red;">no more items</p>
+        </section>
+     
+
+        <!-- Call to Action Section -->
+        <section>
+            <div class="abc All" data-aos="fade-up">
+                <div class="background_icon">
+                    <img src="Vector.png" alt="vector background">
+                </div>
+                <div class="background_info">
+                    <h2>Wellbeing starts with welldoing</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur.<br> Quam ut consequat at a.<br> Diam lacus platea orci vel
+                        elit blandit facilisis enim risus. Ut tristique eget integer odio nec.</p>
+                    <button class="second_button" id="ctaJoinBtn">Join now</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Decorative section -->
+        <section class="last">
+            <div class="plant_protective" data-aos="fade-up">
+                <div class="content" id="pinkSection">
+                    <div class="cla1">
+                        <div class="cl1"><img src="1.png" alt="leave1"></div>
+                        <div class="cl1"><img src="1.png" alt="leave1"></div>
+                    </div>
+                    <div class="cla1">
+                        <div class="cl1"><img src="1.png" alt="leave1"></div>
+                        <div class="cl1"><img src="1.png" alt="leave1"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="limited-offer" data-aos="fade-up">
+  <div class="offer-wrapper">
+    <h2>⏳ Limited Time Offer!</h2>
+    <p class="offer-text">Sign up now and get exclusive health benefits and discounts.</p>
+    <div id="countdown" class="countdown-timer">Loading...</div>
+    <button class="button1">Join Now</button>
+  </div>
+</section>
+
+<section class="tech-posts">
+  <h2>Tech Topics</h2>
+  <input type="text" id="searchInput" placeholder="Search topics..." />
+  <div class="posts-container" id="postsContainer"></div>
+</section>
+
+
+<section id="apiPostsSection">
+  <h2 class="APItitle">Latest Posts</h2>
+  <div id="apiPostsContainer" class="posts-grid"></div>
+</section>
+
+
+        <!-- Footer -->
+        <footer data-aos="fade-up">
+            <div class="footer">
+                <div class="inline">
+                    <div class="footer-logo">
+                        <img src="Ellipse 1.png" alt="Logo" width="26px" height="26px">
+                        <p class="mylogo">Logo</p>
+                    </div>
+                    <div class="footer-item">
+                        <nav class="foot-item">
+                            <ul class="foot-item2">
+                                <li><a href="#">About</a></li>
+                                <li><a href="#">Services</a></li>
+                                <li><a href="#">Team</a></li>
+                                <li><a href="#">Contact</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+                <div class="social-media">
+                    <nav>
+                        <ul class="sm">
+                            <li><img src="twitter.png" alt="twitter" class="twitt"></li>
+                            <li><img src="instagram.png" alt="instagram" class="insta"></li>
+                            <li><img src="linkedin.png" alt="linkedin" class="linked"></li>
+                            <li><img src="facebook.png" alt="facebook" class="fb"></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <button id="themeToggle" class="theme-toggle" aria-pressed="false" title="Toggle Dark/Light">
+  <i class="fa-solid fa-sun"></i>
+</button>
+    <!-- AOS Script -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+        });
+    </script>
+    <script>
+    lottie.loadAnimation({
+        container: document.getElementById('lottie-bg'),
+        renderer: 'svg',
+        loop: true,
+        autoplay: true,
+        path: 'https://assets7.lottiefiles.com/packages/lf20_q5pk6p1k.json' // example animation URL
+    });
+</script><script>
+  function toggleChat() {
+    const chat = document.querySelector('.chatbot-container');
+    chat.style.display = chat.style.display === 'flex' ? 'none' : 'flex';
+  }
+
+  function sendMessage() {
+    const input = document.getElementById('user-input');
+    const message = input.value.trim();
+    if (!message) return;
+
+    const chatBody = document.getElementById('chat-body');
+    
+    // Add user message
+    const userMsg = document.createElement('div');
+    userMsg.className = 'chat-message user';
+    userMsg.textContent = message;
+    chatBody.appendChild(userMsg);
+
+    // Auto-reply
+    const botMsg = document.createElement('div');
+    botMsg.className = 'chat-message bot';
+    botMsg.textContent = getBotReply(message);
+    chatBody.appendChild(botMsg);
+
+    chatBody.scrollTop = chatBody.scrollHeight;
+    input.value = '';
+  }
+
+  function getBotReply(msg) {
+    msg = msg.toLowerCase();
+    if (msg.includes('hello') || msg.includes('hi')) return "Hello! How can I assist you today?";
+
+    if (msg.includes('services')) return "We offer health coaching, yoga sessions, and organic products.";
+        if (msg.includes('price')) return "ask me in whatsapp";
+            if (msg.includes('product')) return "1-health coaching\n 2-yoga sessions\n 3-organic products.";
+
+    if (msg.includes('join')) return "You can join us by clicking the 'Join now' button!";
+    return "I'm not sure how to respond to that, but I'm here to help!";
+  }
+  
+</script>
+
+<script src="main.js"></script>
+
+
+</body>
+</html>
